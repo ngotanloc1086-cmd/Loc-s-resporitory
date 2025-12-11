@@ -1,2 +1,2 @@
 # Loc-s-resporitory
-all you can eat
+nội dung ban đầu của project
